@@ -1,0 +1,2 @@
+C:/Users/motez/medicavie_patient_app/android/app/.cxx/Debug/563b1bl2/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/motez/medicavie_patient_app/android/app/.cxx/Debug/563b1bl2/armeabi-v7a/CMakeFiles/rebuild_cache.dir
